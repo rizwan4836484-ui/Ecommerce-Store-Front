@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import useCart from '../hooks/useCart'
+import ProductImage from '../components/ProductImage'
 
 export default function ProductDetailPage() {
   const { id } = useParams()
@@ -39,7 +40,7 @@ export default function ProductDetailPage() {
       <Link to="/" className="back-link">← Back to products</Link>
       <div className="detail-card">
         <div className="detail-image">
-          <img src={product.thumbnail} alt={product.title} />
+          <ProductImage src={product.thumbnail} alt={product.title} />
         </div>
         <div className="detail-info">
           <span className="category">{product.category}</span>

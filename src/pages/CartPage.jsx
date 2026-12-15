@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import useCart from '../hooks/useCart'
+import ProductImage from '../components/ProductImage'
 
 export default function CartPage() {
   const { cart, removeFromCart, updateQuantity, totalItems } = useCart()
@@ -22,7 +23,7 @@ export default function CartPage() {
         <div className="cart-items">
           {cart.map((item) => (
             <article className="cart-item" key={item.id}>
-              <img src={item.thumbnail} alt={item.title} />
+              <ProductImage src={item.thumbnail} alt={item.title} />
               <div className="cart-item-info">
                 <h2>{item.title}</h2>
                 <strong>${item.price}</strong>

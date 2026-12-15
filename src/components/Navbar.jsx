@@ -6,7 +6,9 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <Link to="/" className="brand">ShopSphere</Link>
+      <Link to="/" className="brand">
+        <span>SM</span>Store
+      </Link>
       <div className="nav-links">
         <NavLink to="/" end>Products</NavLink>
         <NavLink to="/cart" className="cart-link">

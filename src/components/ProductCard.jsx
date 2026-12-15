@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import useCart from '../hooks/useCart'
+import ProductImage from './ProductImage'
 
 export default function ProductCard({ product }) {
   const { addToCart } = useCart()
@@ -7,7 +8,7 @@ export default function ProductCard({ product }) {
   return (
     <article className="product-card">
       <Link to={`/product/${product.id}`} className="product-image-link">
-        <img src={product.thumbnail} alt={product.title} />
+        <ProductImage src={product.thumbnail} alt={product.title} />
       </Link>
       <div className="product-card-body">
         <span className="category">{product.category}</span>
